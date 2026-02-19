@@ -1,0 +1,5 @@
+Homework 1
+
+Review basic Swift programming language
+Take a look at the newest news from the technology section
+Try to write the first Swift tutorial
